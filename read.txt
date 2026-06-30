@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════════════════════
-# LeetTrack — Complete System Blueprint (v2)
+# Algotrack — Complete System Blueprint (v2)
 # ═══════════════════════════════════════════════════════════════════════════════
 # Last Updated: 2026-04-13
 # This document is the single source of truth for both backend and frontend.
@@ -10,7 +10,7 @@
 
 ## 1. System Overview
 
-LeetTrack is a personal web app that applies spaced repetition (same algorithm as
+Algotrack is a personal web app that applies spaced repetition (same algorithm as
 Anki) to LeetCode problems. Problems are tracked across two brackets, scored 0–6
 based on how well you solved them, and scheduled for daily revision. The better
 you solve a problem, the longer before you see it again. Problems you struggle
@@ -32,7 +32,7 @@ Architecture: Monolithic client-server.
 - Register: POST /api/auth/register → {username, email, password} → bcrypt hash → JWT token
 - Login: POST /api/auth/login → {email, password} → verify hash → JWT token
 - Token: Bearer token sent in Authorization header for all protected routes
-- Storage: JWT stored in localStorage as `lt_token`, user object as `lt_user`
+- Storage: JWT stored in localStorage as `at_token`, user object as `at_user`
 - Middleware: server/middleware/auth.js verifies JWT on every protected route
 - Per-user isolation: All user_problems rows are scoped by user_id
   All localStorage keys are prefixed with `u{userId}_` to prevent data leakage
@@ -300,7 +300,7 @@ Tracks daily problem-solving activity in a GitHub-style contribution calendar.
 3. Server is source of truth; localStorage is a fast local cache
 
 **Per-user isolation:**
-- ALL localStorage keys prefixed with `u{userId}_` (e.g., `u3_lt_settings`)
+- ALL localStorage keys prefixed with `u{userId}_` (e.g., `u3_at_settings`)
 - On logout → `clearUserCache()` removes ALL keys with that prefix
 - This prevents data leaking between accounts on the same browser
 
@@ -575,18 +575,18 @@ All keys are prefixed with `u{userId}_` for per-user isolation.
 
 | Key Pattern                                    | Type     | Purpose                            |
 |-----------------------------------------------|----------|-------------------------------------|
-| lt_user                                       | JSON     | Current user (no prefix)            |
-| lt_token                                      | string   | JWT token (no prefix)               |
-| u{id}_lt_settings                             | JSON     | User settings                       |
-| u{id}_lt_joined_series                        | JSON     | Active series {seriesId, mode}      |
-| u{id}_lt_streak_data                          | JSON     | Streak {date: count}                |
-| u{id}_lt_series_solved                        | JSON     | Series solved map                   |
-| u{id}_lt_score                                | number   | Gamification score                  |
-| u{id}_lt_setup_done                           | "true"   | Setup wizard completed flag         |
-| u{id}_lt_daily_unsolved                       | JSON     | Daily unsolved snapshot             |
-| u{id}_lt_daily_revision                       | JSON     | Daily revision snapshot             |
-| u{id}_lt_penalty_applied_{YYYY-MM-DD}         | "true"   | Score penalty already applied flag  |
-| u{id}_lt_penalty_applied_{YYYY-MM-DD}         | "true"   | Score penalty already applied flag  |
+| at_user                                       | JSON     | Current user (no prefix)            |
+| at_token                                      | string   | JWT token (no prefix)               |
+| u{id}_at_settings                             | JSON     | User settings                       |
+| u{id}_at_joined_series                        | JSON     | Active series {seriesId, mode}      |
+| u{id}_at_streak_data                          | JSON     | Streak {date: count}                |
+| u{id}_at_series_solved                        | JSON     | Series solved map                   |
+| u{id}_at_score                                | number   | Gamification score                  |
+| u{id}_at_setup_done                           | "true"   | Setup wizard completed flag         |
+| u{id}_at_daily_unsolved                       | JSON     | Daily unsolved snapshot             |
+| u{id}_at_daily_revision                       | JSON     | Daily revision snapshot             |
+| u{id}_at_penalty_applied_{YYYY-MM-DD}         | "true"   | Score penalty already applied flag  |
+| u{id}_at_penalty_applied_{YYYY-MM-DD}         | "true"   | Score penalty already applied flag  |
 
 ---
 

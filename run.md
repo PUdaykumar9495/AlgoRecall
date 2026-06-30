@@ -1,4 +1,4 @@
-# LeetTrack — How to run
+# AlgoTrack — How to run
 
 ## 1. Add your Gemini API key (optional but recommended)
 Edit `server/.env` and replace `your_gemini_api_key_here` with your key from https://aistudio.google.com

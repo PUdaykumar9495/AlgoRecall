@@ -40,7 +40,7 @@ export default function Navbar({ user, onLogout }) {
             borderRadius: 9, display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: 15, fontWeight: 900, color: 'white',
           }}>L</div>
-          <span className="gradient-text" style={{ fontSize: 16, fontWeight: 800 }}>LeetTrack</span>
+          <span className="gradient-text" style={{ fontSize: 16, fontWeight: 800 }}>LeetLoop by P Uday Kumar</span>
           <span style={{ fontSize: 10, color: 'var(--text-3)', fontWeight: 500 }}>SRS</span>
           {/* Live sync dot */}
           <span

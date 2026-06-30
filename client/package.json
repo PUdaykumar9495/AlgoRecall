@@ -1,8 +1,9 @@
 {
-  "name": "client",
+  "name": "p-uday-kumar-client",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "author": "P Uday Kumar",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
