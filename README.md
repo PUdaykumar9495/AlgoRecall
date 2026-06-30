@@ -1,9 +1,9 @@
-# 🔁 LeetLoop
+# 🔁 AlgoTrack
 
 > **Spaced-repetition DSA practice — study smarter, not harder.**
 <img width="1920" height="1080" alt="Screenshot from 2026-06-08 23-04-45" src="https://github.com/user-attachments/assets/b2bfdad8-e78e-42aa-8af2-d2feb11e7355" />
 
-LeetLoop is a full-stack web app that helps you master Data Structures & Algorithms using a spaced-repetition system (SRS). Log your attempts, track your progress across popular problem series, get AI-powered hints, and let the scheduler automatically tell you which problems to revisit and when.
+AlgoTrack is a full-stack web app that helps you master Data Structures & Algorithms using a spaced-repetition system (SRS). Log your attempts, track your progress across popular problem series, get AI-powered hints, and let the scheduler automatically tell you which problems to revisit and when.
 
 ---
 
@@ -26,7 +26,7 @@ LeetLoop is a full-stack web app that helps you master Data Structures & Algorit
 ## 🗂️ Project Structure
 
 ```
-leetloop/
+AlgoTrack/
 ├── client/          # React + Vite frontend
 │   └── src/
 │       ├── pages/   # Dashboard, AllProblems, ProblemDetail, Series, Settings, Login
@@ -62,9 +62,10 @@ leetloop/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/leetloop.git
-cd leetloop
+cd AlgoTrack
 ```
+
+> **Project by P Uday Kumar**
 
 ### 2. Configure the server environment
 
